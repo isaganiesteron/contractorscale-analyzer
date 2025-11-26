@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm run build:*)",
+      "Bash(DEBUG=true node:*)",
+      "Bash(node -e \"process.env.DEBUG=''true''; require(''child_process'').execSync(''node dist/index.js'', {stdio: ''inherit''})\")",
+      "Bash(npm start)",
+      "Bash(node:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
